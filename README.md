@@ -2,8 +2,7 @@
 
 <img src="./assets/mixtape-header.svg" alt="Cassette-style header with Lakshanasri's repositories as a tracklist and 52 weeks of contribution bars" width="100%">
 
-<img src="./assets/liner-notes.svg" alt="Liner notes: name, short bio and avatar" width="100%">
-
+<img src="./assets/liner-notes.svg?v=2" alt="Liner notes: name, short bio and avatar" width="100%">
 <img src="./assets/side-b-tracks.svg" alt="Side B: top repositories" width="100%">
 
 <a href="https://github.com/lakshanasri30-agal/Truthlens">Truthlens</a> ·
