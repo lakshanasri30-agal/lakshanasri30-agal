@@ -31,8 +31,8 @@ from pathlib import Path
 USERNAME = os.environ.get("GH_USERNAME", "lakshanasri30-agal")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 DISPLAY_NAME = "Lakshanasri"
-BIO = ("CS & AI undergraduate building intelligent software, from web apps "
-       "to embedded systems. Open to AI, software and research internships.")
+BIO = ("CSBS & AI interested undergraduate building intelligent software, "
+       "from web apps to embedded systems. Open to AI, software and research internships.")
 # Repos shown first, in this order. Names that do not exist are skipped.
 TRACKLIST = [
     "Truthlens",
