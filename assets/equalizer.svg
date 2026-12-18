@@ -29,11 +29,11 @@
 <rect x="451.1" y="188.0" width="13.8" height="2.0" rx="1.5" fill="#8FB4E8" fill-opacity="0.35"/>
 <rect x="470.3" y="188.0" width="13.8" height="2.0" rx="1.5" fill="#2F6FC4" fill-opacity="0.35"/>
 <rect x="489.5" y="162.4" width="13.8" height="27.6" rx="1.5" fill="#2F6FC4" fill-opacity="1"/>
-<rect x="508.8" y="174.2" width="13.8" height="15.8" rx="1.5" fill="#2F6FC4" fill-opacity="1"/>
+<rect x="508.8" y="170.3" width="13.8" height="19.7" rx="1.5" fill="#2F6FC4" fill-opacity="1"/>
 <text x="580" y="58" font-size="9" letter-spacing="2" fill="#7A8296">ON REPEAT · CURRENT STREAK</text>
 <text x="580" y="84" font-size="24" font-weight="700" fill="#1B2433">1 days</text>
 <text x="580" y="106" font-size="9" letter-spacing="2" fill="#7A8296">LONGEST PLAY · BEST STREAK</text>
 <text x="580" y="132" font-size="24" font-weight="700" fill="#1B2433">2 days</text>
 <text x="580" y="154" font-size="9" letter-spacing="2" fill="#7A8296">PLAYS THIS YEAR</text>
-<text x="580" y="180" font-size="24" font-weight="700" fill="#1B2433">66</text>
+<text x="580" y="180" font-size="24" font-weight="700" fill="#1B2433">67</text>
 </svg>
